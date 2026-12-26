@@ -65,4 +65,4 @@ Voir [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Licence
 
-Ce projet est licencié sous la licence Apache License 2.0 — voir le fichier `LICENSE` pour le texte complet.
+Le fichier `LICENSE` racine contient un texte incomplet : les droits applicables doivent être clarifiés par leur titulaire. La démonstration comporte son propre fichier de licence.
