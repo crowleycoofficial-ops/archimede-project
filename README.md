@@ -1,5 +1,14 @@
 # Projet Archimède
 
+## Scope and status / Périmètre et statut
+
+Archimède is an exploratory framework and demonstration for reproducible evaluation of computational methods in complex physical systems. The vision described below is a project objective; implementation and independent validation of every proposed capability are not established. The demo has its own [README](archimede-demo/README.md).
+
+François Mathieu · Lux Ferox Independent Research · [ORCID](https://orcid.org/0009-0008-9301-9793) · [Website](https://www.luxferox.eu/). Consult the existing [LICENSE](LICENSE) and any component-specific rights before reuse.
+
+---
+
+
 **Accélérer la conception, l'évaluation et le déploiement de méthodes computationnelles pour les systèmes physiques complexes.**
 
 Archimède est une infrastructure ouverte, reproductible et modulaire. Il ne développe pas de nouveaux algorithmes par défaut ; il accélère leur évaluation, leur comparaison et leur transfert vers des cas réels.
@@ -56,4 +65,4 @@ Voir [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Licence
 
-Ce projet est licencié sous la licence Apache License 2.0 — voir le fichier `LICENSE` pour le texte complet.
+Le fichier `LICENSE` racine contient un texte incomplet : les droits applicables doivent être clarifiés par leur titulaire. La démonstration comporte son propre fichier de licence.
